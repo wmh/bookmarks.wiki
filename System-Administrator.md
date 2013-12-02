@@ -1,0 +1,9 @@
+
++ Server Hardening 
+ + [Securing Your Server](https://library.linode.com/securing-your-server)
+
++ Sendmail
+ + [Bulk Senders Guidelines](https://support.google.com/mail/answer/81126)
+ + [Bounce and Complaint Notifications in Amazon SES](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/bounce-complaint-notifications.html)
+ + [BBC - Future Media Standards &amp; Guidelines - Email Standards v2.1](http://www.bbc.co.uk/guidelines/futuremedia/technical/email.shtml)
+ + [DomainKeys, DKIM, SPF, SpamAssassin Email Validator](http://www.brandonchecketts.com/emailtest.php)
