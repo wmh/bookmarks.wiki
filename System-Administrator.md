@@ -9,3 +9,4 @@
  + [Bounce and Complaint Notifications in Amazon SES](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/bounce-complaint-notifications.html)
  + [BBC - Future Media Standards &amp; Guidelines - Email Standards v2.1](http://www.bbc.co.uk/guidelines/futuremedia/technical/email.shtml)
  + [DomainKeys, DKIM, SPF, SpamAssassin Email Validator](http://www.brandonchecketts.com/emailtest.php)
+ * [Setup OpenDKIM with sendmail/postfix](http://www.elandsys.com/resources/mail/dkim/opendkim.html)
