@@ -4,6 +4,9 @@
 + Server Hardening 
  + [Securing Your Server](https://library.linode.com/securing-your-server)
 
++ MySQL
+ + [Linux performance tuning tips for MySQL](http://www.mysqlperformanceblog.com/2013/12/07/linux-performance-tuning-tips-mysql/)
+
 + Sendmail
  + [Bulk Senders Guidelines](https://support.google.com/mail/answer/81126)
  + [Bounce and Complaint Notifications in Amazon SES](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/bounce-complaint-notifications.html)
