@@ -1,6 +1,7 @@
 + General
  + [http://articles.slicehost.com/](http://articles.slicehost.com/)
  + [https://library.linode.com/](https://library.linode.com/)
+ + [https://www.digitalocean.com/community](https://www.digitalocean.com/community)
 
 + Networking
  + [Multiple IPs](http://serverfault.com/questions/232844/how-do-i-configure-multiple-ips-on-an-ubuntu-server-with-two-ethernet-ports)
