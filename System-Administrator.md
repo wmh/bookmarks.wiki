@@ -9,6 +9,7 @@
 + Server Hardening 
  + [Securing Your Server](https://library.linode.com/securing-your-server)
  + [Set ulimit parameters on ubuntu](http://posidev.com/blog/2009/06/04/set-ulimit-parameters-on-ubuntu/)
+ + [How To Add Swap on Ubuntu 12.04](https://www.digitalocean.com/community/articles/how-to-add-swap-on-ubuntu-12-04)
 
 + MySQL
  + [Linux performance tuning tips for MySQL](http://www.mysqlperformanceblog.com/2013/12/07/linux-performance-tuning-tips-mysql/)
