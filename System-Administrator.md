@@ -20,3 +20,6 @@
  + [BBC - Future Media Standards &amp; Guidelines - Email Standards v2.1](http://www.bbc.co.uk/guidelines/futuremedia/technical/email.shtml)
  + [DomainKeys, DKIM, SPF, SpamAssassin Email Validator](http://www.brandonchecketts.com/emailtest.php)
  * [Setup OpenDKIM with sendmail/postfix](http://www.elandsys.com/resources/mail/dkim/opendkim.html)
+
++ Hardware
+ + [smartmontools (Chinese)](http://ithelp.ithome.com.tw/question/10138336)
