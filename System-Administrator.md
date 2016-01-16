@@ -7,6 +7,7 @@
  + [Multiple IPs](http://serverfault.com/questions/232844/how-do-i-configure-multiple-ips-on-an-ubuntu-server-with-two-ethernet-ports)
 
 + Server Hardening 
+ + [AutomaticSecurityUpdates](https://help.ubuntu.com/community/AutomaticSecurityUpdates)
  + [Securing Your Server](https://library.linode.com/securing-your-server)
  + [Set ulimit parameters on ubuntu](http://posidev.com/blog/2009/06/04/set-ulimit-parameters-on-ubuntu/)
  + [How To Add Swap on Ubuntu 12.04](https://www.digitalocean.com/community/articles/how-to-add-swap-on-ubuntu-12-04)
