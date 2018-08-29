@@ -13,11 +13,11 @@
 
 * [General CSS notes, advice and guidelines](https://github.com/csswizardry/CSS-Guidelines)
 * [Baidu FEX Team Style Guild](https://github.com/fex-team/styleguide)
- * 开源项目目录规范
- * Javascript 编码规范
- * CSS 编码规范
- * HTML 编码规范
- * Markdown 编写规范
+  * 开源项目目录规范
+  * Javascript 编码规范
+  * CSS 编码规范
+  * HTML 编码规范
+  * Markdown 编写规范
 
 ## Bookmarks
 
