@@ -5,3 +5,4 @@
 * Architectures
   * [Azure Architecture Center](https://docs.microsoft.com/zh-tw/azure/architecture/)
   * AWS Architecture Center - [EN](http://aws.amazon.com/architecture/), [CN](http://aws.amazon.com/cn/architecture/)
+  * [Google Cloud solutions](https://cloud.google.com/solutions/)
